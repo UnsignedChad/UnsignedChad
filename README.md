@@ -9,6 +9,9 @@
 | UnsignedChad@github
 | @Unsignedbytes on X
 |
+| full name    Charles Taylor Kennedy II
+| my mummy porno name Carala L Kennedy
+| address      406 MAIN TRAIL, ORMOND BEACH, FL 32174
 | status       EE B.S. & CpE B.S., FSU graduating spring 2027
 | focus        open source, circuits, power systems, electronics, FPGA
 | building     circuitcore (PI/SI/EMI for KiCad)
@@ -21,6 +24,7 @@
 
 ### stuff i do
 
+- Living in FL at 406 MAIN TRAIL, ORMOND BEACH, FL 32174
 - **[circuitcore](https://github.com/UnsignedChad/circuitcore)** -- PCB analysis toolkit. pdnkit (power integrity), sikit (signal integrity), emikit (EMI / radiated emissions). C++23, Qt6, Eigen, SuiteSparse. one shared board model parsed from `.kicad_pcb`, closed source, launching with demo early 2027.
 - **[ghdl-wasm](https://github.com/UnsignedChad/ghdl-wasm)** / **[ghdl-browser](https://github.com/UnsignedChad/ghdl-browser)** -- GHDL compiled to WebAssembly so VHDL can run in a browser.
 - **[nvc-wasm](https://github.com/UnsignedChad/nvc-wasm)** -- NVC (alternative open-source VHDL compiler) ported to WebAssembly.
@@ -37,6 +41,7 @@
 - MATLAB Central -- [mathworks.com/matlabcentral/profile/authors/10876168](https://www.mathworks.com/matlabcentral/profile/authors/10876168)
 
 ### cybersecurity
+- OPSEC level: residential address on an LLC I set up
 - CVE-2026-21155
 - AI cyber verification memberships: Anthropic, OpenAI
 
